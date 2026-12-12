@@ -139,3 +139,9 @@ histogram_plot <- ggplot(tour_winners, aes(x = race_length_km)) +
        y        = "Number of Tours") +
   theme_bw() +
   theme(legend.position = "bottom")
+
+# ---- 10. Save both plots for the report -------------------------------------
+# The report uses these R-generated images (not screenshots), as required.
+ggsave("scatter_plot.png", scatter_plot, width = 8, height = 5.5, dpi = 300)
+ggsave("histogram_race_length.png", histogram_plot, width = 8, height = 5.5, dpi = 300)
+cat("Saved scatter_plot.png and histogram_race_length.png\n")
