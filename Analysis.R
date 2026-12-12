@@ -115,6 +115,27 @@ scatter_plot <- ggplot(tour_winners, aes(x = Year, y = race_length_km)) +
 # normality-based (Pearson) or rank-based (Spearman) correlation test fits.
 # Bins of 250 km, starting at 2000 km.
 race_length_binwidth <- 250
+race_length_mean <- mean(tour_winners$race_length_km)
+race_length_sd   <- sd(tour_winners$race_length_km)
+n_tours          <- nrow(tour_winners)
+
 histogram_plot <- ggplot(tour_winners, aes(x = race_length_km)) +
-  geom_histogram(binwidth = race_length_binwidth, boundary = 2000,
-                 fill = "steelblue", colour = "white")
+  geom_histogram(aes(fill = "Number of Tours"), binwidth = race_length_binwidth,
+                 boundary = 2000, colour = "white") +
+  # Normal (bell) curve with the same mean and SD as the data, scaled from
+  # density to counts (n x bin width) so it matches the height of the bars
+  stat_function(aes(colour = "Normal distribution curve"),
+                fun = function(x) dnorm(x, race_length_mean, race_length_sd) *
+                                  n_tours * race_length_binwidth,
+                linewidth = 1) +
+  scale_fill_manual(name = NULL, values = c("Number of Tours" = "steelblue")) +
+  scale_colour_manual(name = NULL, values = c("Normal distribution curve" = "firebrick")) +
+  scale_x_continuous(limits = c(2000, 6000), breaks = seq(2000, 6000, by = 500)) +
+  labs(title    = "Distribution of Tour de France overall race length, 1903-2023",
+       subtitle = paste0("Bins of ", race_length_binwidth, " km; n = ", n_tours,
+                         " Tours; normal curve: mean = ", round(race_length_mean),
+                         " km, SD = ", round(race_length_sd), " km"),
+       x        = "Overall race length (km)",
+       y        = "Number of Tours") +
+  theme_bw() +
+  theme(legend.position = "bottom")
