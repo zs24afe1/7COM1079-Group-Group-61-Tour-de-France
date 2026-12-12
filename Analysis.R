@@ -34,3 +34,19 @@ tour_winners <- winners_profile %>%
 # Check the merge: still one row per Tour (110 rows) and no duplicated Tours
 stopifnot(nrow(tour_winners) == 110, !any(duplicated(tour_winners$Tour_No)))
 cat("Merged dataset:    ", nrow(tour_winners), "rows,", ncol(tour_winners), "columns\n")
+
+# ---- 4. Clean column names and text fields ----------------------------------
+# read_csv() already removes spaces at the start and end of text values.
+# Remaining issues: spaces inside some column names, two spellings of the
+# same country, a misspelt country and a lower-case surname.
+tour_winners <- tour_winners %>%
+  rename_with(~ str_remove_all(.x, " ")) %>%       # e.g. "NAT _TT_wins" -> "NAT_TT_wins"
+  rename(race_length_km = `Tour_overall_length_(km)`) %>%
+  mutate(
+    Country = recode(Country,
+                     "USA"    = "United States",  # 7 rows used "USA"
+                     "Dnmark" = "Denmark"),       # spelling error (1996)
+    Winner  = recode(Winner, "Lance armstrong" = "Lance Armstrong")
+  )
+
+cat("Countries after cleaning:", n_distinct(tour_winners$Country), "\n")
