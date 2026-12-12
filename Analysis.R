@@ -50,3 +50,18 @@ tour_winners <- tour_winners %>%
   )
 
 cat("Countries after cleaning:", n_distinct(tour_winners$Country), "\n")
+
+# ---- 5. Check race length and report missing values -------------------------
+# read_csv() reads race length as a number; the 1907 value stored as
+# "\t4,488" in the file is read correctly as 4488 km.
+# Check that race length is numeric, complete and in a realistic range.
+stopifnot(is.numeric(tour_winners$race_length_km),
+          !anyNA(tour_winners$race_length_km),
+          all(between(tour_winners$race_length_km, 2000, 6000)))
+cat("Race length (km): min", min(tour_winners$race_length_km),
+    "| max", max(tour_winners$race_length_km), "\n")
+
+# Count missing values in each column that has any (used in report 3.3 and 6.3)
+missing_values <- colSums(is.na(tour_winners))
+cat("Missing values per column:\n")
+print(missing_values[missing_values > 0])
