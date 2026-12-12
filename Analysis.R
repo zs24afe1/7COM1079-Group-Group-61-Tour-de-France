@@ -163,3 +163,16 @@ correlation_method <- if (shapiro_year$p.value < 0.05 || shapiro_length$p.value 
   "pearson"
 }
 cat("Chosen correlation test:", correlation_method, "\n")
+
+# ---- 12. Correlation test: year vs overall race length ----------------------
+# H0: there is no correlation between the year of the Tour and its race length.
+# H1: there is a correlation between the year of the Tour and its race length.
+# exact = FALSE: some race lengths are tied, so an exact Spearman p-value
+# cannot be computed and the normal approximation is used.
+correlation_result <- cor.test(tour_winners$Year, tour_winners$race_length_km,
+                               method = correlation_method, exact = FALSE)
+print(correlation_result)
+
+alpha <- 0.05
+cat("Decision at alpha = 0.05:",
+    if (correlation_result$p.value < alpha) "reject H0" else "do not reject H0", "\n")
