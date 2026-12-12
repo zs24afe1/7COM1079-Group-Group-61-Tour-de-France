@@ -65,3 +65,9 @@ cat("Race length (km): min", min(tour_winners$race_length_km),
 missing_values <- colSums(is.na(tour_winners))
 cat("Missing values per column:\n")
 print(missing_values[missing_values > 0])
+
+# ---- 6. Save the cleaned dataset --------------------------------------------
+# One merged, cleaned file for the Canvas submission (the brief asks for the
+# dataset file to be submitted with the report).
+write_csv(tour_winners, "Tour_Winners_clean.csv", na = "")
+cat("Saved Tour_Winners_clean.csv:", nrow(tour_winners), "rows,", ncol(tour_winners), "columns\n")

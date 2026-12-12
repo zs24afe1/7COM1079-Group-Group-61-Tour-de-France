@@ -1,0 +1,111 @@
+Year,Tour_No,Winner,Country,Team,race_length_km,age,BMI,weight_(Kg),height_(m),rider_type_(PPS),close_rider_type_(PPS),pre_tour_GC_wins,pre_tour_wins,total_completed_stage_races,total_completed_day_races,GT_wins,NAT_TT_wins,NAT_RR_wins,Worlds_RR_wins
+2023,110,Jonas Vingegaard,Denmark,Team Jumbo Visma,3406,25,19.6,60,1.749635531,climber,,3,11,5,1,1,0,0,0
+2022,109,Jonas Vingegaard,Denmark,Team Jumbo Visma,3328,25,19.6,60,1.749635531,climber,,0,2,4,7,0,0,0,0
+2021,108,Tadej Pogacar,Slovenia,UAE Team Emirates,3383,22,21.3,66,1.760281668,climber,,3,4,4,7,1,1,1,0
+2020,107,Tadej Pogacar,Slovenia,UAE Team Emirates,3482,21,21.3,66,1.760281668,climber,,1,4,3,6,0,1,1,0
+2019,106,Egan Bernal,Colombia,Team Ineos,3366,22,19.6,60,1.749635531,climber,,2,1,4,7,0,0,0,0
+2018,105,Geraint Thomas,United Kingdom,Team Sky,3349,32,21.2,71,1.830042787,climber,time trial,1,3,5,3,0,1,1,0
+2017,104,Chris Froome,United Kingdom,Team Sky,3540,36,19.9,69,1.862078592,climber,time trial,0,3,5,4,4,0,0,0
+2016,103,Chris Froome,United Kingdom,Team Sky,3529,35,19.9,69,1.862078592,climber,time trial,2,3,4,1,3,0,0,0
+2015,102,Chris Froome,United Kingdom,Team Sky,3354,34,19.9,69,1.862078592,climber,time trial,2,4,5,1,2,0,0,0
+2014,101,Vincenzo Nibali,Italy,Astana Pro Team,3664,29,20.1,65,1.79828553,climber,,0,1,6,8,2,0,1,0
+2013,100,Chris Froome,United Kingdom,Team Sky,3404,32,19.9,69,1.862078592,climber,time trial,4,5,6,4,1,0,0,0
+2012,99,Bradley Wiggins,United Kingdom,Team Sky,3497,32,19.1,69,1.900674997,time trial,,3,5,5,2,0,2,1,0
+2011,98,Cadel Evans,Australia,BMC Racing Team,3630,34,21.1,64,1.741601377,climber,time trial,2,1,4,6,0,0,0,1
+2010,97,Andy Schleck,Luxembourg,Team Saxo Bank,3642,25,19.7,68,1.857895759,climber,,0,1,4,5,0,2,1,0
+2009,96,Alberto Contador,Spain,Astana,3460,26,20,62,1.760681686,climber,time trial,3,8,6,4,3,1,0,0
+2008,95,Carlos Sastre,Spain,Team CSC Saxo Bank,3554,33,20,60,1.732050808,climber,,0,0,7,9,0,0,0,0
+2007,94,Alberto Contador,Spain,Discovery Channel,3570,24,20,62,1.760681686,climber,time trial,2,4,5,6,0,0,0,0
+2006,93,Oscar Pereiro,Spain,Caisse d'Epargne,3657,30,21.7,68,1.770209183,time trial,climber,0,1,4,5,0,0,0,0
+2005,92,Lance Armstrong,United States,Discovery Channel,3593,34,23.9,75,1.77146135,time trial,climber,0,0,2,4,6,0,1,1
+2004,91,Lance Armstrong,United States,US Postal Service,3390,33,23.9,75,1.77146135,time trial,climber,1,4,6,1,5,0,1,1
+2003,90,Lance Armstrong,United States,US Postal Service,3428,32,23.9,75,1.77146135,time trial,climber,1,1,3,7,4,0,1,1
+2002,89,Lance Armstrong,United States,US Postal Service,3272,31,23.9,75,1.77146135,time trial,climber,2,1,3,4,3,0,1,1
+2001,88,Lance Armstrong,United States,US Postal Service,3454,30,23.9,75,1.77146135,time trial,climber,1,1,5,8,2,0,1,1
+2000,87,Lance Armstrong,United States,US Postal Service,3663,29,23.9,75,1.77146135,time trial,climber,0,1,2,7,1,0,1,1
+1999,86,Lance Armstrong,United States,US Postal Service,3870,28,23.9,75,1.77146135,time trial,climber,0,3,6,9,0,0,1,1
+1998,85,Marco Pantani,Italy,Mercatone Uno,3875,28,19.3,57,1.718536551,climber,,1,4,3,3,1,0,0,0
+1997,84,Jan Ullrich,Germany,Telekom,3950,24,21.8,73,1.829924549,time trial,climber,1,2,6,12,0,1,1,0
+1996,83,Bjarne Riis,Denmark,Telekom,3765,32,21,71,1.838736626,climber,time trial,1,4,2,13,0,1,3,0
+1995,82,Miguel Indurain,Spain,Banesto,3635,31,23.1,80,1.860968421,time trial,,3,7,6,6,6,0,1,0
+1994,81,Miguel Indurain,Spain,Banesto,3978,30,23.1,80,1.860968421,time trial,,2,4,7,5,5,0,1,0
+1993,80,Miguel Indurain,Spain,Banesto,3714,29,23.1,80,1.860968421,time trial,,1,7,6,8,4,0,1,0
+1992,79,Miguel Indurain,Spain,Banesto,3983,28,23.1,80,1.860968421,time trial,,1,5,7,7,2,0,1,0
+1991,78,Miguel Indurain,Spain,Banesto,3914,27,23.1,80,1.860968421,time trial,,1,5,3,8,0,0,0,0
+1990,77,Greg LeMond,United States,Z Tomasso,3504,29,21.1,67,1.781952707,time trial,sprinter,0,1,3,5,2,0,0,2
+1989,76,Greg LeMond,United States,ADR,3285,28,21.1,67,1.781952707,time trial,sprinter,0,0,6,4,1,0,0,2
+1988,75,Pedro Delgado,Spain,Reynolds,3286,28,21.9,64,1.709495373,climber,time trial,0,1,6,6,1,0,0,0
+1987,74,Stephen Roche,Ireland,Carrera,4231,28,24.2,74,1.748671278,time trial,,3,7,7,8,1,0,0,0
+1986,73,Greg LeMond,United States,La Vie Claire,4091,25,21.1,67,1.781952707,time trial,sprinter,1,3,7,11,0,0,0,1
+1985,72,Bernard Hinault,France,La Vie Claire,4100,31,20.5,62,1.739077412,time trial,,1,3,4,11,9,0,1,1
+1984,71,Laurent Fignon,France,Renault,4021,24,22.1,67,1.741170356,time trial,sprinter,0,9,4,12,1,0,1,0
+1983,70,Laurent Fignon,France,Renault,3809,23,22.1,67,1.741170356,time trial,sprinter,0,4,8,4,0,0,0,0
+1982,69,Bernard Hinault,France,Renault,3507,28,20.5,62,1.739077412,time trial,,3,12,6,8,5,0,1,1
+1981,68,Bernard Hinault,France,Renault,3765,27,20.5,62,1.739077412,time trial,,2,13,9,10,4,0,1,1
+1980,67,Joop Zoetemelk,Netherlands,TI Raleigh,3842,34,22.7,68,1.730778644,time trial,,1,8,7,14,1,0,2,0
+1979,66,Bernard Hinault,France,Renault,3765,25,20.5,62,1.739077412,time trial,,2,12,8,15,2,0,1,0
+1978,65,Bernard Hinault,France,Renault,3908,24,20.5,62,1.739077412,time trial,,3,11,7,9,0,0,1,0
+1977,64,Bernard Thevenet,France,Peugeot,4098,29,,,,time trial,climber,0,3,7,11,1,0,1,0
+1976,63,Lucien Van Impe,Belgium,Gitane,4017,30,,58,,climber,time trial,0,4,5,7,0,0,0,0
+1975,62,Bernard Thevenet,France,Peugeot,4000,27,,,,time trial,,2,4,6,11,0,0,1,0
+1974,61,Eddy Merckx,Belgium,Molteni,4098,29,22.3,74,1.821643667,sprinter,time trial,7,24,11,20,10,0,1,3
+1973,60,Luis Ocana,Spain,Bic,4090,28,19.1,52,1.650003966,time trial,,3,4,6,6,1,0,2,0
+1972,59,Eddy Merckx,Belgium,Molteni,3846,27,22.3,74,1.821643667,sprinter,time trial,3,18,6,25,6,0,1,2
+1971,58,Eddy Merckx,Belgium,Molteni,3608,26,22.3,74,1.821643667,sprinter,time trial,7,24,8,25,4,0,1,1
+1970,57,Eddy Merckx,Belgium,Faemino,4254,25,22.3,74,1.821643667,sprinter,time trial,4,17,6,18,3,0,1,1
+1969,56,Eddy Merckx,Belgium,Faema,4117,24,22.3,74,1.821643667,sprinter,time trial,4,23,5,22,1,0,0,1
+1968,55,Jan Janssen,Netherlands,Holland,4492,28,,,,sprinter,,1,8,6,12,1,0,0,1
+1967,54,Roger Pingeon,France,France,4780,27,21.7,72,1.821530222,time trial,sprinter,0,0,1,6,0,0,0,0
+1966,53,Lucien Aimar,France,Ford,4329,25,,,,sprinter,climber,0,1,6,10,0,0,0,0
+1965,52,Felice Gimondi,Italy,Salvarini,4188,23,21.7,71,1.808836477,sprinter,time trial,1,1,3,6,0,0,0,0
+1964,51,Jacques Anquetil,France,St-Raphael,4504,30,22.6,70,1.759927593,time trial,,1,5,4,6,6,0,0,0
+1963,50,Jacques Anquetil,France,St-Raphael,4137,29,22.6,70,1.759927593,time trial,,4,5,6,7,4,0,0,0
+1962,49,Jacques Anquetil,France,St-Raphael,4274,28,22.6,70,1.759927593,time trial,,0,3,3,6,3,0,0,0
+1961,48,Jacques Anquetil,France,France,4397,27,22.6,70,1.759927593,time trial,,2,8,5,10,2,0,0,0
+1960,47,Gastone Nencini,Italy,Italy,4173,30,,,,sprinter,,0,3,4,12,1,0,0,0
+1959,46,Federico Bahamontes,Spain,Spain,4355,31,,,,sprinter,time trial,0,4,3,3,0,1,1,0
+1958,45,Charly Gaul,Luxembourg,Holland Luxembourg,4319,26,21.4,64,1.729350805,sprinter,time trial,0,4,3,4,1,0,2,0
+1957,44,Jacques Anquetil,France,France,4669,23,22.6,70,1.759927593,time trial,,1,3,1,7,0,0,0,0
+1956,43,Roger Walkowiak,France,Nord Est Centre,4496,29,,,,sprinter,,0,0,2,0,0,0,0,0
+1955,42,Louison Bobet,France,France,4495,30,23.4,75,1.790287185,sprinter,,2,9,3,10,2,0,2,1
+1954,41,Louison Bobet,France,France,4656,29,23.4,75,1.790287185,sprinter,,0,3,1,7,1,0,2,1
+1953,40,Louison Bobet,France,France,4479,28,23.4,75,1.790287185,sprinter,,0,2,2,11,0,0,2,0
+1952,39,Fausto Coppi,Italy,Italy,4898,33,21.7,68,1.770209183,sprinter,,1,4,2,9,4,0,3,0
+1951,38,Hugo Koblet,Switzerland,Switzerland,4690,26,,,,sprinter,,0,4,3,6,1,0,1,0
+1950,37,Ferdinand Kubler,Switzerland,Switzerland,4775,31,21.7,68,1.770209183,sprinter,,1,4,4,8,0,0,3,0
+1949,36,Fausto Coppi,Italy,Italy,4808,30,22.3,66,1.720360792,sprinter,,1,8,1,8,3,0,3,0
+1948,35,Gino Bartali,Italy,Italy,4922,34,23.1,60,1.611645928,sprinter,,1,4,2,5,4,0,2,0
+1947,34,Jean Robic,France,Ouest,4640,26,,,,climber,sprinter,0,3,1,4,0,0,0,0
+1939,33,Sylvere Maes,Belgium,Belgium,4224,30,22.6,66,1.708904322,sprinter,time trial,0,0,0,1,1,0,0,0
+1938,32,Gino Bartali,Italy,Italy,4694,24,,,,sprinter,,0,4,0,8,2,0,1,0
+1937,31,Roger Lapebie,France,France,4415,26,,,,sprinter,,1,1,1,2,0,0,1,0
+1936,30,Sylvere Maes,Belgium,Belgium,4442,27,,,,sprinter,time trial,0,0,1,3,0,0,0,0
+1935,29,Romain Maes,Belgium,Belgium,4338,22,,,,sprinter,,0,1,2,3,0,0,0,0
+1934,28,Antonin Magne,France,France,4470,30,,,,sprinter,,0,0,0,4,1,0,0,0
+1933,27,Georges Speicher,France,France,4395,26,,,,sprinter,,0,2,1,3,0,0,0,1
+1932,26,Andre Leducq,France,France,4479,28,,,,sprinter,,0,0,0,0,1,0,0,0
+1931,25,Antonin Magne,France,France,5091,27,,,,sprinter,,0,0,1,0,0,0,0,0
+1930,24,Andre Leducq,France,France,4822,26,,,,sprinter,,0,0,0,0,0,0,0,0
+1929,23,Maurice De Waele,Belgium,Alcyon,5286,33,,,,sprinter,,1,2,2,1,0,0,0,0
+1928,22,Nicolas Frantz,Luxembourg,Alcyon,5476,29,,,,sprinter,,0,3,2,4,1,0,6,0
+1927,21,Nicolas Frantz,Luxembourg,Alcyon,5398,28,,,,sprinter,,0,3,0,4,0,0,5,0
+1926,20,Lucien Buysse,Belgium,Automoto,5745,34,,,,climber,sprinter,0,0,0,1,0,0,0,0
+1925,19,Ottavio Bottecchia,Italy,Automoto,5440,31,,,,sprinter,climber,0,1,0,1,1,0,0,0
+1924,18,Ottavio Bottecchia,Italy,Automoto,5425,30,,,,sprinter,climber,0,0,0,4,0,0,0,0
+1923,17,Henri Pelissier,France,Automoto,5386,33,,,,sprinter,climber,0,1,0,2,0,0,0,0
+1922,16,Firmin Lambot,Belgium,Cycles Peugeot,5375,36,,,,climber,,0,0,1,0,1,0,3,0
+1921,15,Leon Scieur,Belgium,La Sportive,5484,33,,,,climber,,0,0,0,3,0,0,2,0
+1920,14,Philippe Thys,Belgium,La Sportive,5503,30,,,,climber,sprinter,0,0,0,2,2,0,1,0
+1919,13,Firmin Lambot,Belgium,La Sportive,5560,33,,,,climber,,0,0,0,1,0,0,3,0
+1914,12,Philippe Thys,Belgium,Cycles Peugeot,5380,24,,,,climber,sprinter,0,1,0,2,1,0,0,0
+1913,11,Philippe Thys,Belgium,Cycles Peugeot,5287,23,,,,climber,sprinter,0,0,0,1,0,0,0,0
+1912,10,Odile Defraye,Belgium,Alycon,5289,24,,,,sprinter,climber,1,4,1,2,0,0,1,0
+1911,9,Gustave Garrigou,France,Alycon,5344,27,,,,climber,,0,1,0,5,0,0,0,0
+1910,8,Octave Lapize,France,Alycon,4734,21,,,,climber,sprinter,0,2,0,5,0,0,0,0
+1909,7,Francois Faber,Luxembourg,Alycon,4497,22,27.8,88,1.779176109,climber,,0,2,0,7,0,0,0,0
+1908,6,Lucien Petit-Breton,France,Cycles Peugeot,4487,25,,,,climber,,1,5,1,2,1,0,0,0
+1907,5,Lucien Petit-Breton,France,Cycles Peugeot,4488,24,,,,climber,,0,2,0,3,0,0,0,0
+1906,4,Rene Pottier,France,Cycles Peugeot,4637,27,,,,climber,,0,0,0,1,0,0,0,0
+1905,3,Louis Trousselier,France,Cycles Peugeot,2994,24,,,,climber,,0,2,0,2,0,0,0,0
+1904,2,Henri Cornet,France,Cycles JC,2428,19,,,,climber,,0,0,0,1,0,0,0,0
+1903,1,Maurice Garin,France,La Francaise,2428,32,22.9,60,1.618668384,sprinter,,0,1,0,1,0,0,0,0
