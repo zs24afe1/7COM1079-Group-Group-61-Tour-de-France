@@ -71,3 +71,17 @@ print(missing_values[missing_values > 0])
 # dataset file to be submitted with the report).
 write_csv(tour_winners, "Tour_Winners_clean.csv", na = "")
 cat("Saved Tour_Winners_clean.csv:", nrow(tour_winners), "rows,", ncol(tour_winners), "columns\n")
+
+# ---- 7. Descriptive statistics for the two variables in the RQ ---------------
+# Year of the Tour and overall race length (km); used in report 3.2 and 3.3.
+descriptive_stats <- tour_winners %>%
+  pivot_longer(c(Year, race_length_km), names_to = "variable") %>%
+  group_by(variable) %>%
+  summarise(n      = n(),
+            mean   = round(mean(value), 1),
+            median = median(value),
+            sd     = round(sd(value), 1),
+            min    = min(value),
+            max    = max(value))
+cat("Descriptive statistics:\n")
+print(descriptive_stats)
