@@ -145,3 +145,21 @@ histogram_plot <- ggplot(tour_winners, aes(x = race_length_km)) +
 ggsave("scatter_plot.png", scatter_plot, width = 8, height = 5.5, dpi = 300)
 ggsave("histogram_race_length.png", histogram_plot, width = 8, height = 5.5, dpi = 300)
 cat("Saved scatter_plot.png and histogram_race_length.png\n")
+
+# ---- 11. Check normality to choose the correlation test ----------------------
+# Pearson's correlation assumes both variables are approximately normally
+# distributed; if either is not, Spearman's rank correlation is used instead.
+# Shapiro-Wilk test (base R): p < 0.05 means the data are not normal.
+shapiro_year   <- shapiro.test(tour_winners$Year)
+shapiro_length <- shapiro.test(tour_winners$race_length_km)
+cat("Shapiro-Wilk test, Year:           W =", round(shapiro_year$statistic, 3),
+    ", p =", signif(shapiro_year$p.value, 3), "\n")
+cat("Shapiro-Wilk test, race length km: W =", round(shapiro_length$statistic, 3),
+    ", p =", signif(shapiro_length$p.value, 3), "\n")
+
+correlation_method <- if (shapiro_year$p.value < 0.05 || shapiro_length$p.value < 0.05) {
+  "spearman"
+} else {
+  "pearson"
+}
+cat("Chosen correlation test:", correlation_method, "\n")
