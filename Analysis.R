@@ -85,3 +85,9 @@ descriptive_stats <- tour_winners %>%
             max    = max(value))
 cat("Descriptive statistics:\n")
 print(descriptive_stats)
+
+# ---- 8. Main plot: scatter plot of year against race length -----------------
+# A scatter plot shows the relationship between two numeric variables,
+# which suits a correlation research question. One point per Tour.
+scatter_plot <- ggplot(tour_winners, aes(x = Year, y = race_length_km)) +
+  geom_point()
