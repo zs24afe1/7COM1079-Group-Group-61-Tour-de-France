@@ -109,3 +109,12 @@ scatter_plot <- ggplot(tour_winners, aes(x = Year, y = race_length_km)) +
        y        = "Overall race length (km)") +
   theme_bw() +
   theme(legend.position = "bottom")
+
+# ---- 9. Supplementary plot: histogram of race length ------------------------
+# Shows the distribution of race length, which helps decide whether a
+# normality-based (Pearson) or rank-based (Spearman) correlation test fits.
+# Bins of 250 km, starting at 2000 km.
+race_length_binwidth <- 250
+histogram_plot <- ggplot(tour_winners, aes(x = race_length_km)) +
+  geom_histogram(binwidth = race_length_binwidth, boundary = 2000,
+                 fill = "steelblue", colour = "white")
