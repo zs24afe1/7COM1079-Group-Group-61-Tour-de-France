@@ -90,4 +90,22 @@ print(descriptive_stats)
 # A scatter plot shows the relationship between two numeric variables,
 # which suits a correlation research question. One point per Tour.
 scatter_plot <- ggplot(tour_winners, aes(x = Year, y = race_length_km)) +
-  geom_point()
+  geom_point(aes(colour = "Tour de France (one per year)"), size = 2) +
+  # Straight trend line to show the overall direction of the relationship
+  geom_smooth(aes(colour = "Linear trend line"), method = "lm", formula = y ~ x,
+              se = FALSE, linewidth = 1) +
+  scale_colour_manual(name   = NULL,
+                      values = c("Tour de France (one per year)" = "steelblue",
+                                 "Linear trend line"             = "firebrick")) +
+  # Show points only for the Tours and a line only for the trend in the legend
+  guides(colour = guide_legend(override.aes = list(shape    = c(NA, 16),
+                                                   linetype = c("solid", "blank")))) +
+  # Axes extend beyond the data (1903-2023, 2428-5745 km)
+  scale_x_continuous(limits = c(1900, 2030), breaks = seq(1900, 2030, by = 10)) +
+  scale_y_continuous(limits = c(2000, 6000), breaks = seq(2000, 6000, by = 500)) +
+  labs(title    = "Overall race length of the Tour de France by year, 1903-2023",
+       subtitle = "Each point is one Tour; no race was held in 1915-1918 or 1940-1946",
+       x        = "Year of the Tour",
+       y        = "Overall race length (km)") +
+  theme_bw() +
+  theme(legend.position = "bottom")
