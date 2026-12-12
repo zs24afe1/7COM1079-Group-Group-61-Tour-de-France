@@ -4,13 +4,24 @@
 # Research question: Is there a correlation between the year of the
 # Tour de France and its overall race length (km)?
 # Packages: tidyverse and base R only (as required by the brief)
+#
+# Run from the project folder with:  Rscript Analysis.R > Rscript.log 2>&1
+#
+# Steps: load and merge the three data files -> clean -> check and save the
+# dataset -> descriptive statistics -> scatter plot and histogram ->
+# normality check -> correlation test and decision on H0.
+#
+# Outputs: Tour_Winners_clean.csv, scatter_plot.png,
+#          histogram_race_length.png and (via the command above) Rscript.log
 # =============================================================================
 
-# ---- 1. Load packages -------------------------------------------------------
+# ---- 1. Load packages and set the significance level ------------------------
 # Start-up messages and "built under R version" warnings are hidden so that
 # Rscript.log shows only the analysis output.
-# Run with: Rscript Analysis.R > Rscript.log 2>&1
 suppressWarnings(suppressPackageStartupMessages(library(tidyverse)))
+
+# Significance level used for the normality checks and the correlation test
+alpha <- 0.05
 
 # ---- 2. Load the three original data files ----------------------------------
 # File 1: winner profile (country, team, race length, age, body measurements)
@@ -75,7 +86,7 @@ print(missing_values[missing_values > 0])
 write_csv(tour_winners, "Tour_Winners_clean.csv", na = "")
 cat("Saved Tour_Winners_clean.csv:", nrow(tour_winners), "rows,", ncol(tour_winners), "columns\n")
 
-# ---- 7. Descriptive statistics for the two variables in the RQ ---------------
+# ---- 7. Descriptive statistics for the two variables in the RQ --------------
 # Year of the Tour and overall race length (km); used in report 3.2 and 3.3.
 descriptive_stats <- tour_winners %>%
   pivot_longer(c(Year, race_length_km), names_to = "variable") %>%
@@ -149,10 +160,10 @@ ggsave("scatter_plot.png", scatter_plot, width = 8, height = 5.5, dpi = 300)
 ggsave("histogram_race_length.png", histogram_plot, width = 8, height = 5.5, dpi = 300)
 cat("Saved scatter_plot.png and histogram_race_length.png\n")
 
-# ---- 11. Check normality to choose the correlation test ----------------------
+# ---- 11. Check normality to choose the correlation test ---------------------
 # Pearson's correlation assumes both variables are approximately normally
 # distributed; if either is not, Spearman's rank correlation is used instead.
-# Shapiro-Wilk test (base R): p < 0.05 means the data are not normal.
+# Shapiro-Wilk test (base R): p < alpha (0.05) means the data are not normal.
 shapiro_year   <- shapiro.test(tour_winners$Year)
 shapiro_length <- shapiro.test(tour_winners$race_length_km)
 cat("Shapiro-Wilk test, Year:           W =", round(shapiro_year$statistic, 3),
@@ -160,7 +171,7 @@ cat("Shapiro-Wilk test, Year:           W =", round(shapiro_year$statistic, 3),
 cat("Shapiro-Wilk test, race length km: W =", round(shapiro_length$statistic, 3),
     ", p =", signif(shapiro_length$p.value, 3), "\n")
 
-correlation_method <- if (shapiro_year$p.value < 0.05 || shapiro_length$p.value < 0.05) {
+correlation_method <- if (shapiro_year$p.value < alpha || shapiro_length$p.value < alpha) {
   "spearman"
 } else {
   "pearson"
@@ -176,6 +187,6 @@ correlation_result <- cor.test(tour_winners$Year, tour_winners$race_length_km,
                                method = correlation_method, exact = FALSE)
 print(correlation_result)
 
-alpha <- 0.05
-cat("Decision at alpha = 0.05:",
+# Decision: reject H0 if the p-value is below the significance level
+cat("Decision at alpha =", paste0(alpha, ":"),
     if (correlation_result$p.value < alpha) "reject H0" else "do not reject H0", "\n")
