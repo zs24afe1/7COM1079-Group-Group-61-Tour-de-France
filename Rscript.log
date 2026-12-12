@@ -1,0 +1,33 @@
+File 1 (profile):   110 rows, 12 columns
+File 2 (pre-tour):  110 rows, 7 columns
+File 3 (titles):    110 rows, 7 columns
+Merged dataset:     110 rows, 20 columns
+Countries after cleaning: 15 
+Race length (km): min 2428 | max 5745 
+Missing values per column:
+                   BMI            weight_(Kg)             height_(m) 
+                    40                     39                     40 
+close_rider_type_(PPS) 
+                    62 
+Saved Tour_Winners_clean.csv: 110 rows, 20 columns
+Descriptive statistics:
+# A tibble: 2 × 7
+  variable           n  mean median    sd   min   max
+  <chr>          <int> <dbl>  <dbl> <dbl> <dbl> <dbl>
+1 Year             110  1966  1968.  35.2  1903  2023
+2 race_length_km   110  4186  4108. 705.   2428  5745
+Saved scatter_plot.png and histogram_race_length.png
+Shapiro-Wilk test, Year:           W = 0.952 , p = 0.000596 
+Shapiro-Wilk test, race length km: W = 0.969 , p = 0.012 
+Chosen correlation test: spearman 
+
+	Spearman's rank correlation rho
+
+data:  tour_winners$Year and tour_winners$race_length_km
+S = 389563, p-value < 2.2e-16
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+       rho 
+-0.7562502 
+
+Decision at alpha = 0.05: reject H0 

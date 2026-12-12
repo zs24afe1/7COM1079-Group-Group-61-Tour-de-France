@@ -7,7 +7,10 @@
 # =============================================================================
 
 # ---- 1. Load packages -------------------------------------------------------
-library(tidyverse)
+# Start-up messages and "built under R version" warnings are hidden so that
+# Rscript.log shows only the analysis output.
+# Run with: Rscript Analysis.R > Rscript.log 2>&1
+suppressWarnings(suppressPackageStartupMessages(library(tidyverse)))
 
 # ---- 2. Load the three original data files ----------------------------------
 # File 1: winner profile (country, team, race length, age, body measurements)
