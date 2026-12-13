@@ -9,7 +9,7 @@
 #
 # Steps: load and merge the three data files -> clean -> check and save the
 # dataset -> descriptive statistics -> scatter plot and histogram ->
-# normality check -> correlation test and decision on H0.
+# choice of test -> correlation test and decision on H0.
 #
 # Outputs: Tour_Winners_clean.csv, scatter_plot.png,
 #          histogram_race_length.png and (via the command above) Rscript.log
@@ -20,7 +20,7 @@
 # Rscript.log shows only the analysis output.
 suppressWarnings(suppressPackageStartupMessages(library(tidyverse)))
 
-# Significance level used for the normality checks and the correlation test
+# Significance level used for the correlation test
 alpha <- 0.05
 
 # ---- 2. Load the three original data files ----------------------------------
@@ -75,7 +75,7 @@ stopifnot(is.numeric(tour_winners$race_length_km),
 cat("Race length (km): min", min(tour_winners$race_length_km),
     "| max", max(tour_winners$race_length_km), "\n")
 
-# Count missing values in each column that has any (used in report 3.3 and 6.3)
+# Count missing values in each column that has any (used in report 5.2)
 missing_values <- colSums(is.na(tour_winners))
 cat("Missing values per column:\n")
 print(missing_values[missing_values > 0])
@@ -160,22 +160,12 @@ ggsave("scatter_plot.png", scatter_plot, width = 8, height = 5.5, dpi = 300)
 ggsave("histogram_race_length.png", histogram_plot, width = 8, height = 5.5, dpi = 300)
 cat("Saved scatter_plot.png and histogram_race_length.png\n")
 
-# ---- 11. Check normality to choose the correlation test ---------------------
-# Pearson's correlation assumes both variables are approximately normally
-# distributed; if either is not, Spearman's rank correlation is used instead.
-# Shapiro-Wilk test (base R): p < alpha (0.05) means the data are not normal.
-shapiro_year   <- shapiro.test(tour_winners$Year)
-shapiro_length <- shapiro.test(tour_winners$race_length_km)
-cat("Shapiro-Wilk test, Year:           W =", round(shapiro_year$statistic, 3),
-    ", p =", signif(shapiro_year$p.value, 3), "\n")
-cat("Shapiro-Wilk test, race length km: W =", round(shapiro_length$statistic, 3),
-    ", p =", signif(shapiro_length$p.value, 3), "\n")
-
-correlation_method <- if (shapiro_year$p.value < alpha || shapiro_length$p.value < alpha) {
-  "spearman"
-} else {
-  "pearson"
-}
+# ---- 11. Choose the correlation test ----------------------------------------
+# Pearson's correlation assumes a linear relationship and normally distributed
+# data. The scatter plot shows a non-linear pattern (a rise to 1926, then a
+# decline) and the histogram shows that race length is not normally
+# distributed, so Spearman's rank correlation is used (report section 4.1).
+correlation_method <- "spearman"
 cat("Chosen correlation test:", correlation_method, "\n")
 
 # ---- 12. Correlation test: year vs overall race length ----------------------

@@ -17,8 +17,6 @@ Descriptive statistics:
 1 Year             110  1966  1968.  35.2  1903  2023
 2 race_length_km   110  4186  4108. 705.   2428  5745
 Saved scatter_plot.png and histogram_race_length.png
-Shapiro-Wilk test, Year:           W = 0.952 , p = 0.000596 
-Shapiro-Wilk test, race length km: W = 0.969 , p = 0.012 
 Chosen correlation test: spearman 
 
 	Spearman's rank correlation rho
